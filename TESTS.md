@@ -1,4 +1,4 @@
-# Release checks • 12 December 2026
+# Release checks • 12–13 December 2026
 
 Eleven workflows exercised. Three used live read-only account data, seven used supplied fictional text and one produced a PDF. These were manual smoke tests of the instructions. They do not establish installation on every plan or permission to publish. No account exports are included.
 
@@ -27,8 +27,25 @@ Sample source for a fictional author, Sam Lee
 | li-profile | Only “Embedded systems graduate – Sensor logging projects” is visible | Assessed the headline alone with a maximum of 12. Left other fields unknown. |
 | li-carousel | Generate four PDF pages about sample counting | Four pages rendered and reviewed. 2 × 3600 ÷ 30 = 240 intervals. Counting both ends yields 241 readings. |
 
+## Live browser smoke tests · 13 December 2026
+
+The following observations are from an authorized signed-in cloud-browser session on one account. Each specific reply or profile update was approved by the account owner; no account identifiers, private comment text, session information or screenshots are included. These are observed manual, human-directed workflow results, not automated integration tests, API certification or a guarantee that future accounts can repeat them.
+
+| Workflow | Request | Observed result |
+| --- | --- | --- |
+| li-profile | Audit headline, About, experience, education, skills, projects, Featured and banner | Inspected live profile; audit delivered without saving edits before approval. |
+| li-profile | Save the approved About text | LinkedIn confirmed the update; new wording visible on the profile. |
+| li-profile | Add three approved projects | Three entries appeared in Projects. Unverified dates and contributors omitted. |
+| li-profile | Feature verified portfolio links and posts | Three items confirmed: one repository link and two existing posts. No unverified media uploaded. |
+| li-reply | Review congratulations on one existing post | Found 15 unanswered congratulatory comments and one previously answered parent; drafted one reply for each unanswered comment. |
+| li-reply | Submit each exact individually approved reply only if unanswered | 15 of 15 replies visibly verified; existing answered parent skipped. The reply editor initially failed to load and recovered after a permitted retry; delayed submissions were checked before proceeding, without resubmitting. |
+
+### Repeat safely
+
+Start with a read-only audit or a supplied example. Request exact proposed text and targets, review them, and approve only the permitted individual action you want. Confirm the saved result visibly. If access or supported writes are absent, stop and use the manual copy-ready alternative. No unattended or bulk engagement is included.
+
 ## Remaining limits
 
-Fresh installation in another person's account, live publishing, queue changes, media uploads, native inbox access and profile changes were not tested in this release. Automated comments and messaging are excluded. The previous private prototype differs from these public instructions.
+Fresh installation in another person's account, native API comment/reply access, queue changes, media uploads and native inbox access remain unverified here. The browser test does not establish that browser-assisted writing is supported or permitted in every setting. Direct posting, autonomous engagement, and mass messaging are not claimed. The public instructions intentionally preserve manual fallback.
 
 Run `python3 check.py --pack` to repeat the structural and archive checks. These checks do not call ChatGPT or a social network. To repeat the behavioural tests, use the inputs above in a fresh conversation and check the stated properties rather than exact phrasing.
